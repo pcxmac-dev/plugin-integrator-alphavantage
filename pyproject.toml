@@ -8,6 +8,8 @@ version = "0.3.1"  # the plugin's own release (CHANGELOG.md; on release/0.2.0 wi
 description = "Alpha Vantage for Liminal: daily bars of stocks listed in London, Toronto, TSX Venture, Xetra, BSE, Shanghai and Shenzhen on a free key, the latest 100 days a request."
 readme = "README.md"
 requires-python = ">=3.10"
+# licence: 0BSD (LICENSE, LICENSE.md; D21). No PEP 639 `license` field: it needs setuptools >= 77, and this
+# build asks setuptools >= 68
 # the library it plugs into (the class contract with the API cards, plugin API 2.2: liminal-libs 1.49.0); which app
 # releases can load it is the plugin API the plugin declares (PLUGIN.api, checked when the app loads it), not this line
 dependencies = ["liminal-libs>=1.49.0"]
